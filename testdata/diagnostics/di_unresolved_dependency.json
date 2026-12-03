@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "code": "DI_UNRESOLVED_DEPENDENCY",
+  "severity": "error",
+  "symbol": "app.UserService",
+  "location": {"file": "internal/user/service.go", "line": 18, "column": 5},
+  "related": [],
+  "suggestions": [{"action": "register_service", "symbol": "NewPostgresUserRepository"}],
+  "revision": "content-hash"
+}
